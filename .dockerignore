@@ -1,0 +1,14 @@
+venv/
+.git/
+.gitignore
+.dvc/
+.dvcignore
+data/
+mlflow_artifacts/
+mlflow.db
+plots/
+__pycache__/
+*.pyc
+.DS_Store
+check_model.py
+client_test.py
